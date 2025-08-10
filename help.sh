@@ -352,8 +352,8 @@ mostrar_comandos_termux_automacao() {
 
 
 mostrar_comandos_git() {
-    banner
  clear
+ banner
  echo -e "${green}${bold}"
  echo "█████████████████████████████████████████████████████████████████████████████████"
  echo "██                                     GIT                                    ██"
@@ -405,13 +405,13 @@ mostrar_comandos_git() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- mostrar_menu_termux_linguagens  # ou menu_kali, dependendo de onde estiver sendo chamado
+ menu_linguagens  # ou menu_kali, dependendo de onde estiver sendo chamado
 
 }
 
 mostrar_comandos_python() {
-    banner
- clear
+  clear
+  banner
  echo -e "${green}${bold}"
  echo "█████████████████████████████████████████████████████████████████████████████████"
  echo "██                                  PYTHON                                     ██"
@@ -474,17 +474,17 @@ mostrar_comandos_python() {
  Por isso, dominar o pip + python é ESSENCIAL!${reset}
 
  ${bold}By: K1r4_Fr13nd5 e 4NUB15_Fr13nd5${reset}
-"
+ "
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- mostrar_menu_termux_linguagens  # ou menu_kali, se for o caso
+ menu_linguagens  # ou menu_kali, se for o caso
 
 }
 
 mostrar_comandos_bash() {
-    banner
-    clear
+  clear
+  banner
  echo -e "${green}${bold}"
  echo "█████████████████████████████████████████████████████████████████████████████████"
  echo "██                                  BASH                                       ██"
@@ -546,7 +546,7 @@ mostrar_comandos_bash() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- mostrar_menu_termux_linguagens  # ou menu_kali, dependendo de onde estiver sendo chamado
+ menu_linguagens  # ou menu_kali, dependendo de onde estiver sendo chamado
 
 }
 
@@ -606,7 +606,7 @@ mostrar_comandos_perl() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- mostrar_menu_termux_linguagens  # ou menu_kali, conforme a origem
+ menu_linguagens  # ou menu_kali, conforme a origem
 
 }
 
@@ -675,7 +675,7 @@ mostrar_comandos_js() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- mostrar_menu_termux_linguagens  # ou menu_kali
+ menu_linguagens  # ou menu_kali
 
 }
 
@@ -736,7 +736,7 @@ mostrar_comandos_pip() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- mostrar_menu_termux_linguagens  # ou menu_kali
+ menu_linguagens  # ou menu_kali
 }
 
 mostrar_comandos_automacao() {
@@ -803,7 +803,7 @@ mostrar_comandos_automacao() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- menu_termux
+ menu_linguagens
 
 }
 
@@ -870,7 +870,7 @@ mostrar_comandos_termux_personalizacao() {
 
  echo ""
  read -p "Pressione Enter para voltar ao menu..." pause
- menu_termux
+ menu_linguagens  # ou menu_kali, dependendo de onde estiver sendo chamado
 
 }
 
@@ -1127,6 +1127,8 @@ mostrar_comandos_kali_automacao() {
 
 
 mostrar_comandos_kali_personalizacao() {
+  clear
+  banner
   echo -e "${green}${bold}"
   echo "█████████████████████████████████████████████████████████████████████████████████"
   echo "██                       KALI LINUX - PERSONALIZAÇÃO DO SISTEMA                ██"
@@ -1557,6 +1559,8 @@ whatweb_menu() {
 }
 
 dirb_menu() {
+  clear
+  banner
   echo -e "${green}${bold}"
   echo "█████████████████████████████████████████████████████████████████████████████████"
   echo "██                               DIRB TOOL                                  ██"
@@ -1912,6 +1916,8 @@ setoolkit_menu() {
 }
 
 metasploit_menu() {
+  clear
+  banner
   echo -e "${green}${bold}"
   echo "█████████████████████████████████████████████████████████████████████████████████"
   echo "██                      METASPLOIT FRAMEWORK                               ██"
@@ -2140,16 +2146,16 @@ sair() {
     echo -e "${cyan}   Volte sempre para novas atualizações e mais aprendizado.${reset}"
     echo
     echo -e "${blue}📡 Comunidade:${reset}"
-    echo -e "${white}  Telegram (Comunidade):${reset} ${cyan}http://t.me/Bl4z_3n${reset}"
-    echo -e "${white}  GitHub (Projetos):${reset}     ${cyan}https://github.com/K1r4Fr13nd5${reset}"
+    echo -e "${white}  Telegram (4NUB15):${reset} ${cyan}http://t.me/Bl4z_3n${reset}"
+    echo -e "${white}  Telegram (K1r4):${reset} ${cyan}http://t.me/NeroLuckas6_6n${reset}"
+    echo -e "${white}  GitHub (Projetos):${reset}${cyan}https://github.com/K1r4Fr13nd5${reset}"
     echo
     echo -e "${magenta}Assinatura:${reset}"
     echo -e "${white}  Ferramenta criada por:${reset} ${green}K1r4_Fr13nd5 </> & 4NUB15_Fr13nd5${reset}"
     echo -e "${white}  Sociedade Fr13nd5 - Ética, Aprendizado e Resistência${reset}"
     echo
     echo -e "${red}[x] Encerrando...${reset}"
-    sleep 2
-    clear
+    sleep 1
     exit 0
 }
 
@@ -2159,3 +2165,4 @@ trap sair SIGINT
 
 # ====== Início ======
 menu_principal
+ 
